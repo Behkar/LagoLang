@@ -38,7 +38,7 @@ fc main() {
 ### Build and install
 
 ```sh
-git clone <repository-url> lago
+git clone https://github.com/Behkar/LagoLang.git
 cd lago
 sh install.sh
 ```
