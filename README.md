@@ -1,5 +1,8 @@
 # Lago Lang
 
+![LagoLang](assets/logo.png)
+
+
 Lago is a small, statically typed, compiled language with ownership and **no lifetime
 annotations**. Its compiler is written in Rust and uses
 [Cranelift](https://cranelift.dev) to generate native code. The name is inspired by Esperanto.
