@@ -1,6 +1,8 @@
 # Lago Lang
 
-![LagoLang](assets/logo.png)
+<p align="center">
+  <img src="assets/logo.png" alt="لوگوی LagoLang" width="200">
+</p>
 
 
 Lago is a small, statically typed, compiled language with ownership and **no lifetime
