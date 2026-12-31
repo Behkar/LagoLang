@@ -1,9 +1,10 @@
 use crate::ast::*;
 use crate::lexer::Tok;
 
-const KEYWORDS: [&str; 20] = [
+const KEYWORDS: [&str; 21] = [
     "struct", "enum", "fc", "let", "mut", "if", "else", "while", "for", "in",
     "match", "return", "break", "continue", "true", "false", "borrow", "inout", "as", "mod",
+    "loop",
 ];
 
 const LEVELS: [&[&str]; 9] = [
@@ -224,7 +225,11 @@ impl Parser {
         } else if self.eat_word("while") {
             let cond = self.with_structs(false)?;
             return Ok(Stmt { kind: StmtKind::While(cond, self.block()?), line });
+        } else if self.eat_word("loop") {                       // new
+            let cond = Expr::new(ExprKind::Bool(true), line);   // new
+            return Ok(Stmt { kind: StmtKind::While(cond, self.block()?), line }); // new
         } else if self.eat_word("for") {
+            // ... unchanged from here
             let name = self.ident()?;
             if !self.eat_word("in") {
                 return self.error("expected `in`");
