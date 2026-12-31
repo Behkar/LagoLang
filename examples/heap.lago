@@ -1,0 +1,42 @@
+struct Student { name: String, scores: Vec<u8> }
+
+fc average(borrow s: Student) -> (usize, usize) {
+    let mut total: usize = 0;
+    for i in 0..s.scores.len() {
+        total += s.scores[i] as usize;
+    }
+    return (total / s.scores.len(), total % s.scores.len());
+}
+
+fc grade(score: usize) -> char {
+    match score {
+        90..101 => { return 'A'; }
+        80..90 => { return 'B'; }
+        _ => { return 'C'; }
+    }
+}
+
+fc main() {
+    let mut s = Student { name: String::from("Ana"), scores: Vec::new() };
+    s.scores.push(90);
+    s.scores.push(85);
+    s.name.push_str(" Lago");
+
+    let (mean, rest) = average(borrow s);
+    print(s.name);           // Ana Lago
+    print(mean);             // 87
+    print(rest);             // 1
+    print(grade(mean));      // B
+
+    let mut words: Vec<String> = Vec::new();
+    words.push(String::from("unu"));
+    words.push(String::from("du"));
+    let last = words.pop();
+    print(last);             // du
+    print(words.len());      // 1
+
+    let mut flags: u8 = 1 << 2;
+    flags |= 1;
+    print(flags);            // 5
+    print(!flags);           // 250
+}

@@ -1,0 +1,45 @@
+struct Point { x: f64, y: f64 }
+
+enum Shape {
+    Empty,
+    Circle(f64),
+    Rect(Point, Point),
+}
+
+fc area(borrow s: Shape) -> f64 {
+    match s {
+        Shape::Empty => { return 0.0; }
+        Shape::Circle(r) => { return 3.14159 * r * r; }
+        Shape::Rect(a, b) => { return (b.x - a.x) * (b.y - a.y); }
+    }
+}
+
+fc double_all(inout a: [i32; 4]) {
+    for i in 0..len(a) {
+        a[i] *= 2;
+    }
+}
+
+fc main() {
+    let shapes = [
+        Shape::Empty,
+        Shape::Circle(1.0),
+        Shape::Rect(Point { x: 0.0, y: 0.0 }, Point { x: 2.0, y: 3.0 }),
+    ];
+    for i in 0..len(shapes) {
+        print(area(borrow shapes[i]));   // 0, 3.14159, 6
+    }
+
+    let mut numbers: [i32; 4] = [1, 2, 3, 4];
+    double_all(inout numbers);
+    print(numbers[3]);                   // 8
+
+    let small: u8 = 250;
+    print(small as i64 + 10);            // 260
+
+    let name: str = "Lago";
+    print(name);                         // Lago
+    print(len(name));                    // 4
+    print(name == "Lago");               // true
+    print('ĝ');                          // ĝ
+}

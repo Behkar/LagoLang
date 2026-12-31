@@ -1,0 +1,21 @@
+struct Counter { total: i64, steps: i64 }
+
+fc add(inout c: Counter, n: i64) {
+    c.total = c.total + n;
+    c.steps = c.steps + 1;
+}
+
+fc show(borrow c: Counter) {
+    print(c.total);
+    print(c.steps);
+}
+
+fc main() {
+    let mut c = Counter { total: 0, steps: 0 };
+    let mut i = 1;
+    while i <= 10 {
+        add(inout c, i);
+        i = i + 1;
+    }
+    show(borrow c);
+}
