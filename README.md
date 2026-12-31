@@ -39,7 +39,7 @@ fc main() {
 
 ```sh
 git clone https://github.com/Behkar/LagoLang.git
-cd lago
+cd LagoLang
 sh install.sh
 ```
 
