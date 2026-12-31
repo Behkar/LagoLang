@@ -1,0 +1,7 @@
+fc main() {
+    let mut n = 0;
+    until n == 3 {
+        print(n);      // 0, 1, 2
+        n += 1;
+    }
+}
