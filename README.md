@@ -85,6 +85,7 @@ lago run           # build and run
 - `if` / `else if`, `while`, `for i in a..b`, `break`, `continue`, `return`
 - `match` on enum variants (exhaustive), integers and characters
   (alternatives `1 | 2`, ranges `3..10` with the end excluded)
+- `loop` (infinite loop, left with `break` or `return`)
 
 **Ownership**
 - Passing by value moves non-`Copy` values
