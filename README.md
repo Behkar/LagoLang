@@ -3,12 +3,11 @@
 <p align="center">
   <img src="assets/logo.png" alt="logo LagoLang" width="400">
 </p>
-![Repo Size](https://img.shields.io/github/repo-size/Behkar/LagoLang)
-![Top Language](https://img.shields.io/github/languages/top/Behkar/LagoLang)
-![Language Count](https://img.shields.io/github/languages/count/Behkar/LagoLang)
-![Code Size](https://img.shields.io/github/languages/code-size/Behkar/LagoLang)
-![Last Commit](https://img.shields.io/github/last-commit/Behkar/LagoLang)
-![Linux](https://img.shields.io/badge/Linux-Ubuntu%2020.04+-dd4814?style=flat)
+
+![Repo Size](https://img.shields.io/github/repo-size/Behkar/LagoLang?style=flat-square)
+![Top Language](https://img.shields.io/github/languages/top/Behkar/LagoLang?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/Behkar/LagoLang?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-Ubuntu%2020.04+-dd4814?style=flat-square)
 
 
 Lago is a small, statically typed, compiled language with ownership and **no lifetime
