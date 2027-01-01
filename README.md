@@ -6,15 +6,14 @@
 
 <h1 align="center">Lago Programming Language</h1>
 
-<hr style="border: none; border-top: 1px solid #30363d; margin: 12px 0;" />
 
 <p align="center">
-  Lago is a small, statically typed, compiled language with ownership and <strong>no lifetime annotations</strong>. Its compiler is written in Rust and uses.
+  Lago is a small, statically typed, compiled language with ownership and <strong>no lifetime annotations</strong>. Its compiler is written in Rust and uses.[Cranelift](https://cranelift.dev) to generate native code. The name is inspired by Esperanto.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Lago-Programming%20Language-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Lago">
-  <img src="https://img.shields.io/badge/RELEASE-v1.0.0-0078d4?style=for-the-badge" alt="Release">
+  <img src="https://img.shields.io/badge/RELEASE-v0.1.0-0078d4?style=for-the-badge" alt="Release">
   <img src="https://img.shields.io/github/repo-size/Behkar/LagoLang?style=for-the-badge&label=REPO%20SIZE" alt="Repo Size">
 </p>
 
@@ -23,7 +22,7 @@
   <img src="https://img.shields.io/badge/OS-Linux%20%2F%20Unix-2ea44f?style=for-the-badge" alt="OS">
 </p>
 
-[Cranelift](https://cranelift.dev) to generate native code. The name is inspired by Esperanto.
+
 
 > **Status:** early experimental project. The language and the compiler may change
 > without notice. The latest features (`String`, `Vec`, tuples, automatic drops)
