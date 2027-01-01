@@ -8,7 +8,7 @@
 
 
 <p align="center">
-  Lago is a small, statically typed, compiled language with ownership and <strong>no lifetime annotations</strong>. Its compiler is written in Rust and uses. [Cranelift](https://cranelift.dev) to generate native code. The name is inspired by Esperanto.
+  Lago is a small, statically typed, compiled language with ownership and <strong>no lifetime annotations</strong>. Its compiler is written in Rust and uses <a href="https://cranelift.dev">Cranelift</a> to generate native code. The name is inspired by Esperanto.
 </p>
 
 <p align="center">
