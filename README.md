@@ -4,14 +4,25 @@
   <img src="assets/logo.png" alt="logo LagoLang" width="400">
 </p>
 
-![Repo Size](https://img.shields.io/github/repo-size/Behkar/LagoLang?style=flat-square)
-![Top Language](https://img.shields.io/github/languages/top/Behkar/LagoLang?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/Behkar/LagoLang?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-Ubuntu%2020.04+-dd4814?style=flat-square)
+<h1 align="center">Lago Programming Language</h1>
 
+<hr style="border: none; border-top: 1px solid #30363d; margin: 12px 0;" />
 
-Lago is a small, statically typed, compiled language with ownership and **no lifetime
-annotations**. Its compiler is written in Rust and uses
+<p align="center">
+  Lago is a small, statically typed, compiled language with ownership and <strong>no lifetime annotations</strong>. Its compiler is written in Rust and uses.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Lago-Programming%20Language-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Lago">
+  <img src="https://img.shields.io/badge/RELEASE-v1.0.0-0078d4?style=for-the-badge" alt="Release">
+  <img src="https://img.shields.io/github/repo-size/Behkar/LagoLang?style=for-the-badge&label=REPO%20SIZE" alt="Repo Size">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LINUX-All%20Distros-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/OS-Linux%20%2F%20Unix-2ea44f?style=for-the-badge" alt="OS">
+</p>
+
 [Cranelift](https://cranelift.dev) to generate native code. The name is inspired by Esperanto.
 
 > **Status:** early experimental project. The language and the compiler may change
